@@ -1,0 +1,8 @@
+// src/main/java/com/dorm/fw/DormUtil.java
+package com.dorm.fw;
+
+public class DormUtil {
+    public static String hello() {
+        return "dorm-fw works!";
+    }
+}
